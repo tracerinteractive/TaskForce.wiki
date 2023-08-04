@@ -1,0 +1,6 @@
+* [Restrict Spawns](#spawns)
+* [Place Bomb](#bomb)
+* [Place Zones](#zones)
+* [Place Bots](#bots)
+	* [Setup Navigation](#recast-navmesh)
+* [Setup Respawn](#respawn-points)
