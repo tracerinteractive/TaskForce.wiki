@@ -9,7 +9,8 @@ This will be details about the lighting settings.
 
 ![Sun Settings](https://github.com/tracerinteractive/TaskForce/assets/43829991/efce171c-ab14-4860-b3c3-788e38daeedd)
 
-#### :warning: Skylight Mobility
+#### Skylight Mobility
+> :warning: This is an important bug fix!
 
 For performance reasons, the default engine settings do not enable Lumen Global Illumination at this time. Therefore it is recommended that you do not use this feature on your maps at this time. However this will cause **shadow artifacts** unless you change the skylight mobility from *Movable* to *Stationary* in your sky blueprint.
 
