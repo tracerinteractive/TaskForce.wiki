@@ -14,7 +14,7 @@ This will be details about the lighting settings.
 For performance reasons, the default engine settings do not enable Lumen Global Illumination at this time. Therefore it is recommended that you do not use this feature on your maps at this time. However this will cause **shadow artifacts** unless you change the skylight mobility from *Movable* to *Stationary* in your sky blueprint.
 
 ![Skylight Mobility](https://github.com/tracerinteractive/TaskForce/assets/43829991/36afd4f2-f7f4-4413-9635-6077b3540c6c)
-> You can type "mobility" into the search to quickly find the settings.
+> You can type "mobility" into the search to quickly find this setting.
 
 ### Clouds
 
