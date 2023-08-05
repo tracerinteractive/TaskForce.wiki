@@ -114,4 +114,6 @@ If an editor update is required just double-click the `Update.bat` file.
 The latest files will be downloaded and updated automatically by git.
 > You should also [update projects](../#update-project) after the editor is updated.
 
+![Pull Command](https://github.com/tracerinteractive/TaskForce/assets/43829991/eafb4822-3bfe-4c21-91ae-345272cd6c63)
+
 **You have successfully updated your editor!**
