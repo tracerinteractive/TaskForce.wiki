@@ -43,3 +43,26 @@ It is recommended to "Run as administrator" and you should then see this prompt:
 > :warning: You must have [git](https://git-scm.com/download/win) installed to run the `Install.bat` and `Update.bat` files!
 
 ![Command Prompt](https://github.com/tracerinteractive/TaskForce/assets/43829991/9a26534a-203f-48a0-9508-ba8207016808)
+
+#### Personal Access Token
+
+To generate a token click your account icon in the top-right of GitHub and go to settings.
+
+![GitHub Settings](https://github.com/tracerinteractive/TaskForce/assets/43829991/f5c4583b-b145-4f87-9d5a-95654d45e738)
+
+Then go to the *Developer settings* section at the bottom.
+
+![Developer Settings](https://github.com/tracerinteractive/TaskForce/assets/43829991/105ec587-d569-4e88-99d4-fad8cd699cd6)
+
+Expand the *Personal access tokens* tab, go to *Tokens (classic)*, and click the *Generate new token* button.
+> You should generate a classic token *for general use* (not a *fine-grained, repo-scoped* token).
+
+![Tokens Classic](https://github.com/tracerinteractive/TaskForce/assets/43829991/2a760f88-30b5-4d03-9f9e-9584d6731952) ![New Token](https://github.com/tracerinteractive/TaskForce/assets/43829991/3fc47e69-1122-4632-b867-c5c62b46cc26)
+
+Set the *Note* to `taskforce` and a desired expiration. Also define access for the *repo* scope.
+
+![Token Settings](https://github.com/tracerinteractive/TaskForce/assets/43829991/85730b38-720e-4c02-8894-0aec2d38c006)
+
+Then click the *Generate token* button at the bottom.
+
+![Generate Token](https://github.com/tracerinteractive/TaskForce/assets/43829991/1e616619-726c-440e-be7d-a44720a14257)
