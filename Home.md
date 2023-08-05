@@ -81,15 +81,15 @@ To copy your *Personal access token* click the button next to it.
 ![Copy Token](https://github.com/tracerinteractive/TaskForce/assets/43829991/e1f05d44-71b2-49c5-9eb4-7cc3876975a8)
 
 Now paste the token into the command prompt and hit enter to clone the repository.
-> You can paste into a command prompt by right-clicking on the window.
+> :warning: You can not see any text in a password prompt! The token will be *HIDDEN* when you paste.
 
-![Paste Token](https://github.com/tracerinteractive/TaskForce/assets/43829991/38ce4289-53f6-49a0-9f01-4d5ec103b874)
-> :warning: You can not see any text in a password prompt! The token will be *HIDDEN*.
+![Paste Token](https://github.com/tracerinteractive/TaskForce/assets/43829991/93cf270b-e60a-4b87-9487-55e2cd37eb6a)
+> You can paste into a command prompt by right-clicking on the window title bar.
 
 After the repository is cloned you should see the `UnrealEngine-taskforce` folder on your drive.
-> You can delete the `Install.bat` file since it is no longer needed.
 
 ![Install Folder](https://github.com/tracerinteractive/TaskForce/assets/43829991/b74ecf42-480f-4c3f-95fa-d70439fddb2a)
+> You can delete the `Install.bat` file since it is no longer needed.
 
 Right-click on `Setup.bat` and select "Run as administrator" to install the engine.
 
