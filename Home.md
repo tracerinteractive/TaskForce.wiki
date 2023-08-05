@@ -26,4 +26,20 @@ Once you've created a new project, you can jump into any of the following tasks:
 
 ### Clone Repository
 
-This will be advanced download and installation instructions to support automatic updates.
+The engine installation supports *AUTOMATIC UPDATES* when using the `Install.bat` file.
+> You can download the batch script here:  
+> [github.com/tracerinteractive/TaskForce/blob/main/Install.bat](https://github.com/tracerinteractive/TaskForce/blob/main/Install.bat)
+
+Just click the icon in the corner to download the file.
+
+![Download Script](https://github.com/tracerinteractive/TaskForce/assets/43829991/5d9054e8-115b-4f98-a595-1ca8ba2dc40c)
+
+Once downloaded move `Install.bat` to your desired installation drive.
+> This shows an install on the `C:\` drive, but you can use any drive you'd like.
+
+![Run Install](https://github.com/tracerinteractive/TaskForce/assets/43829991/6a83499d-defe-4bcc-8171-1daf1fd33e7e)
+
+It is recommended to "Run as administrator" and you should then see this prompt:
+> :warning: You must have [git](https://git-scm.com/download/win) installed to run the `Install.bat` and `Update.bat` files!
+
+![Command Prompt](https://github.com/tracerinteractive/TaskForce/assets/43829991/9a26534a-203f-48a0-9508-ba8207016808)
