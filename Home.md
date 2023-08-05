@@ -34,15 +34,24 @@ Just click the icon in the corner to download the file.
 
 ![Download Script](https://github.com/tracerinteractive/TaskForce/assets/43829991/5d9054e8-115b-4f98-a595-1ca8ba2dc40c)
 
-Once downloaded move `Install.bat` to your desired installation drive.
+Once downloaded move `Install.bat` to your desired installation drive and run the script.
+> :warning: You must have [git](https://git-scm.com/download/win) installed to run the `Install.bat` and `Update.bat` files!
+
+![Run Install](https://github.com/tracerinteractive/TaskForce/assets/43829991/5a27080e-14c1-4416-8f03-63934f54e6fc)
 > This shows an install on the `C:\` drive, but you can use any drive you'd like.
 
-![Run Install](https://github.com/tracerinteractive/TaskForce/assets/43829991/6a83499d-defe-4bcc-8171-1daf1fd33e7e)
+**Do not login using the GitHub popup!** It doesn't work anymore so just close it...
 
-It is recommended to "Run as administrator" and you should then see this prompt:
+![GitHub Login](https://github.com/tracerinteractive/TaskForce/assets/43829991/e0927bfc-31b3-41fa-8b42-88a3ac03ef6a)
 
-![Command Prompt](https://github.com/tracerinteractive/TaskForce/assets/43829991/9a26534a-203f-48a0-9508-ba8207016808)
-> :warning: You must have [git](https://git-scm.com/download/win) installed to run the `Install.bat` and `Update.bat` files!
+After the popup is closed you should see this message in the command prompt:
+
+![Username Prompt](https://github.com/tracerinteractive/TaskForce/assets/43829991/49128b9e-8640-4f0a-8914-4d7592762fe3)
+
+Type your GitHub username and hit enter. **Do not type your password!**
+
+![Password Prompt](https://github.com/tracerinteractive/TaskForce/assets/43829991/38ce4289-53f6-49a0-9f01-4d5ec103b874)
+> :warning: You must use a GitHub personal access token as your password.
 
 #### Personal Access Token
 
