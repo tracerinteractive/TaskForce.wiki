@@ -76,8 +76,25 @@ Now paste the token into the command prompt and hit enter to install.
 
 ![Paste Token](https://github.com/tracerinteractive/TaskForce/assets/43829991/3ea44b3b-10a7-430e-a7b3-91c043599816)
 
-Once the install is complete you should have the `UnrealEngine-taskforce` folder on your drive.
+After the repository is cloned you should see the `UnrealEngine-taskforce` folder on your drive.
 > You can delete the `Install.bat` file since it is no longer needed.
 
 ![Install Folder](https://github.com/tracerinteractive/TaskForce/assets/43829991/9dd9a489-9e1f-40ee-80f2-3653a871bbf8)
 
+Right-click on `Setup.bat` and select "Run as administrator" to install the engine.
+
+![Run Setup](https://github.com/tracerinteractive/TaskForce/assets/43829991/77bbe327-ff39-46bd-b039-c3b810fc9e4e)
+
+Once the setup is complete double-click on `Launcher.bat` to boot the editor.
+> You can drag and drop `Launcher.bat` (using the *right mouse button*) to your desktop to create a shortcut.
+
+![Start Launcher](https://github.com/tracerinteractive/TaskForce/assets/43829991/5176a364-7afa-4a57-80f4-7687f430f91b)
+
+**You have now successfully installed the Task Force Editor!**
+
+### Update Editor
+
+If an editor update is required just double-click the `Update.bat` file.
+> :warning: DO NOT LEAVE THE EDITOR OPEN WHEN UPDATING THE INSTALL!
+
+**You have successfully updated your editor!**
