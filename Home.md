@@ -84,8 +84,11 @@ Now paste the token into the command prompt and hit enter to clone the repositor
 > :warning: You can not see any text in a password prompt! The token will be *HIDDEN* when you paste.
 
 ![Paste Token](https://github.com/tracerinteractive/TaskForce/assets/43829991/93cf270b-e60a-4b87-9487-55e2cd37eb6a)
+
 > You can paste into a command prompt by right-clicking on the window title bar...  
 > ...or even by right-clicking anywhere inside the command prompt window.
+
+![Clone Command](https://github.com/tracerinteractive/TaskForce/assets/43829991/128ad41a-6a18-42fc-bcba-fd6acc903134)
 
 After the repository is cloned you should see the `UnrealEngine-taskforce` folder on your drive.
 
