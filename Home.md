@@ -84,7 +84,8 @@ Now paste the token into the command prompt and hit enter to clone the repositor
 > :warning: You can not see any text in a password prompt! The token will be *HIDDEN* when you paste.
 
 ![Paste Token](https://github.com/tracerinteractive/TaskForce/assets/43829991/93cf270b-e60a-4b87-9487-55e2cd37eb6a)
-> You can paste into a command prompt by right-clicking on the window title bar.
+> You can paste into a command prompt by right-clicking on the window title bar...  
+> ...or even by right-clicking anywhere inside the command prompt window.
 
 After the repository is cloned you should see the `UnrealEngine-taskforce` folder on your drive.
 
@@ -107,5 +108,10 @@ Once the setup is complete double-click on `Launcher.bat` to boot the editor.
 
 If an editor update is required just double-click the `Update.bat` file.
 > :warning: DO NOT LEAVE THE EDITOR OPEN WHEN UPDATING THE INSTALL!
+
+![Run Update](https://github.com/tracerinteractive/TaskForce/assets/43829991/09640fae-292d-4e2b-9007-571738d54b8c)
+
+The latest files will be downloaded and updated automatically by git.
+> You should also [update projects](../#update-project) after the editor is updated.
 
 **You have successfully updated your editor!**
