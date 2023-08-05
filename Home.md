@@ -37,7 +37,7 @@ Just click the icon in the corner to download the file.
 Once downloaded move `Install.bat` to your desired installation drive and run the script.
 > :warning: You must have [git](https://git-scm.com/download/win) installed to run the `Install.bat` and `Update.bat` files!
 
-![Run Install](https://github.com/tracerinteractive/TaskForce/assets/43829991/5a27080e-14c1-4416-8f03-63934f54e6fc)
+![Run Install](https://github.com/tracerinteractive/TaskForce/assets/43829991/d92515dc-afe4-4eca-bdae-353243240972)
 > This shows an install on the `C:\` drive, but you can use any drive you'd like.
 
 **Do not login using the GitHub popup!** It doesn't work anymore so just close it...
@@ -88,17 +88,18 @@ Now paste the token into the command prompt and hit enter to clone the repositor
 
 After the repository is cloned you should see the `UnrealEngine-taskforce` folder on your drive.
 
-![Install Folder](https://github.com/tracerinteractive/TaskForce/assets/43829991/b74ecf42-480f-4c3f-95fa-d70439fddb2a)
+![Install Folder](https://github.com/tracerinteractive/TaskForce/assets/43829991/628e0c10-893d-4f6b-8e9a-97cf0c9f02a7)
 > You can delete the `Install.bat` file since it is no longer needed.
 
 Right-click on `Setup.bat` and select "Run as administrator" to install the engine.
 
-![Run Setup](https://github.com/tracerinteractive/TaskForce/assets/43829991/72c84bda-093b-457a-a009-05ef61c9976f)
+![Run Setup](https://github.com/tracerinteractive/TaskForce/assets/43829991/039f7c24-0d4c-4616-bee9-f5c0b847529d)
 
 Once the setup is complete double-click on `Launcher.bat` to boot the editor.
-> You can drag and drop `Launcher.bat` (using the *right mouse button*) to your desktop to create a shortcut.
+> You can drag and drop `Launcher.bat` (using the *right mouse button*) to create a shortcut.
 
-![Start Launcher](https://github.com/tracerinteractive/TaskForce/assets/43829991/5176a364-7afa-4a57-80f4-7687f430f91b)
+![Start Launcher](https://github.com/tracerinteractive/TaskForce/assets/43829991/328b1d12-d8bf-4ef0-a40d-1e95aba81a24)
+> Or you can create a shortcut to `Engine\Binaries\Win64\UnrealEditor.exe` instead.
 
 **You have now successfully installed the Task Force Editor!**
 
