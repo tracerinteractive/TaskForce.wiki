@@ -40,9 +40,9 @@ Once downloaded move `Install.bat` to your desired installation drive.
 ![Run Install](https://github.com/tracerinteractive/TaskForce/assets/43829991/6a83499d-defe-4bcc-8171-1daf1fd33e7e)
 
 It is recommended to "Run as administrator" and you should then see this prompt:
-> :warning: You must have [git](https://git-scm.com/download/win) installed to run the `Install.bat` and `Update.bat` files!
 
 ![Command Prompt](https://github.com/tracerinteractive/TaskForce/assets/43829991/9a26534a-203f-48a0-9508-ba8207016808)
+> :warning: You must have [git](https://git-scm.com/download/win) installed to run the `Install.bat` and `Update.bat` files!
 
 #### Personal Access Token
 
@@ -83,7 +83,7 @@ After the repository is cloned you should see the `UnrealEngine-taskforce` folde
 
 Right-click on `Setup.bat` and select "Run as administrator" to install the engine.
 
-![Run Setup](https://github.com/tracerinteractive/TaskForce/assets/43829991/77bbe327-ff39-46bd-b039-c3b810fc9e4e)
+![Run Setup](https://github.com/tracerinteractive/TaskForce/assets/43829991/5a3e7ab6-0287-4bbc-9878-cafa15124009)
 
 Once the setup is complete double-click on `Launcher.bat` to boot the editor.
 > You can drag and drop `Launcher.bat` (using the *right mouse button*) to your desktop to create a shortcut.
