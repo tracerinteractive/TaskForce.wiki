@@ -81,9 +81,11 @@ To copy your *Personal access token* click the button next to it.
 ![Copy Token](https://github.com/tracerinteractive/TaskForce/assets/43829991/e1f05d44-71b2-49c5-9eb4-7cc3876975a8)
 
 Now paste the token into the command prompt and hit enter to clone the repository.
-> :warning: You can not see any text in a password prompt! The token will be *HIDDEN* when you paste.
+> :warning: You must have a GitHub account [linked](../#link-accounts) to an Epic Games account! 
 
 ![Paste Token](https://github.com/tracerinteractive/TaskForce/assets/43829991/93cf270b-e60a-4b87-9487-55e2cd37eb6a)
+
+#### $\textcolor{red}{\textsf{The text in a password prompt is BLANK, so the token will be HIDDEN when you paste!}}$ 
 
 > You can paste into a command prompt by right-clicking on the window title bar...  
 > ...or even by right-clicking anywhere inside the command prompt window.
