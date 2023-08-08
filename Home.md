@@ -93,9 +93,9 @@ Now paste the token into the command prompt and hit enter to clone the repositor
 ![Clone Command](https://github.com/tracerinteractive/TaskForce/assets/43829991/128ad41a-6a18-42fc-bcba-fd6acc903134)
 
 After the repository is cloned you should see the `UnrealEngine-taskforce` folder on your drive.
+> You can delete the `Install.bat` file since it is no longer needed.
 
 ![Install Folder](https://github.com/tracerinteractive/TaskForce/assets/43829991/628e0c10-893d-4f6b-8e9a-97cf0c9f02a7)
-> You can delete the `Install.bat` file since it is no longer needed.
 
 Right-click on `Setup.bat` and select "Run as administrator" to install the engine.
 
