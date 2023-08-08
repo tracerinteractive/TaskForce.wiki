@@ -17,3 +17,13 @@ The `upload` console command is used to upload a new or existing map to the work
 ```
 upload [itemID] <MapName> <ProjectFolder>
 ```
+
+To upload a **NEW MAP** use the command as follows:
+
+![New Upload](https://github.com/tracerinteractive/TaskForce/assets/43829991/9fb07082-6091-4de0-82c9-cc729f086b95)
+
+To upload an **EXISTING MAP** use the command as follows:
+
+![Existing Upload](https://github.com/tracerinteractive/TaskForce/assets/43829991/11204bb5-5653-4e12-849b-6ea69d6aea30)
+
+The *item ID* of your workshop item can be found in the URL of the page.
