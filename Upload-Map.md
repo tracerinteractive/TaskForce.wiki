@@ -57,6 +57,11 @@ The workshop maps you've uploaded should be listed.
 
 ![Workshop Items](https://github.com/tracerinteractive/TaskForce/assets/43829991/5b6a6896-7fdb-488f-9ada-2dfa5212b468)
 
-Now right-click on the background of the page and *Copy Page URL*.
+Now the address bar in your Steam client should have your *item ID*.
+> This is only accessible in Steam. If using the website the URL is already in your browser.
 
-![Page URL](https://github.com/tracerinteractive/TaskForce/assets/43829991/f3e82b0b-fc80-4713-8666-a183fff30ab0)
+![Address Bar](https://github.com/tracerinteractive/TaskForce/assets/43829991/64b0b5d8-7efb-45f0-af9c-00f54b3a8506)
+
+Or you can right-click on the background of the page and *Copy Page URL*.
+
+![Page URL](https://github.com/tracerinteractive/TaskForce/assets/43829991/0c9252fd-c361-4eaf-baeb-68d895b08b55)
