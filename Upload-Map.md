@@ -1,3 +1,19 @@
 * [:warning: Validate Content](#validate-content)
 * [Set Map Name/Description](#map-name-description)
 * [Restrict Game Modes](#supported-game-modes)
+
+To upload a map to the workshop you must boot the game in `-workshop` mode.
+> There is a `TaskForceWorkshop.bat` launch script in your project folder.
+
+![Workshop Launcher](https://github.com/tracerinteractive/TaskForce/assets/43829991/17bce412-0c78-452b-96bd-4dd3dad704c3)
+
+This launches the game in *workshop mode* which is a windowed mode with only a console.
+> Your graphics settings when resizing the window will not overwrite your in-game settings.
+
+![Workshop Mode](https://github.com/tracerinteractive/TaskForce/assets/43829991/435fa1b1-8181-48fb-8f1e-9d8341474a48)
+
+The `upload` console command is used to upload a new or existing map to the workshop.
+
+```
+upload [itemID] <MapName> <ProjectFolder>
+```
