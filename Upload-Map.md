@@ -13,6 +13,7 @@ This launches the game in *workshop mode* which is a windowed mode with only a c
 ![Workshop Mode](https://github.com/tracerinteractive/TaskForce/assets/43829991/435fa1b1-8181-48fb-8f1e-9d8341474a48)
 
 The `upload` console command is used to upload a new or existing map to the workshop.
+> You can have more than one map in a single project, so the map name is required.
 
 ```
 upload [ItemID] <MapName> <ProjectFolder>
@@ -27,5 +28,18 @@ To upload an **EXISTING MAP** use the command as follows:
 
 ![Existing Upload](https://github.com/tracerinteractive/TaskForce/assets/43829991/87dd897b-16e4-46cb-8d9a-592878ba99b5)
 
+After the command is executed you should see the following output in the console:
+
+![Upload Command](https://github.com/tracerinteractive/TaskForce/assets/43829991/7995dd74-45da-4612-a7ab-a2e718e29d3a)
+
+This process will cook, pack, and upload. Once complete you should see this in the console:
+> You can write down your *item ID* now if you don't want to find it later.
+
+![Workshop Done](https://github.com/tracerinteractive/TaskForce/assets/43829991/4d5c16d6-309a-4e37-901b-9fe70a217663)
+
+The other *item IDs* are reserved for dedicated servers (and only around 10% of the size).
+> You can ignore the *item IDs* for Windows Server and Linux Server.
+
 #### Workshop Items
 The *item ID* of your workshop item can be found in the URL of the page.
+
