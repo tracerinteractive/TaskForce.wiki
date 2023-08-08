@@ -41,15 +41,22 @@ The other *item IDs* are reserved for dedicated servers (and only around 10% of 
 > You can ignore the *item IDs* for Windows Server and Linux Server.
 
 #### Workshop Items
-The *item ID* of your workshop item can be found in the URL of the page.
+The *item ID* of your workshop map can be found in the URL of the page.
 
 ![Item ID](https://github.com/tracerinteractive/TaskForce/assets/43829991/29322e76-f249-4721-90b7-296efea9c183)
 
-To find the page of your workshop item go to your Steam profile.
+To find the page of your workshop map go to your Steam profile.
 
-![Steam Profile](https://github.com/tracerinteractive/TaskForce/assets/43829991/7f972745-9adc-4b20-a1e7-89d181da2a7c)
+![Steam Menu](https://github.com/tracerinteractive/TaskForce/assets/43829991/7f972745-9adc-4b20-a1e7-89d181da2a7c)
 
 Then click on the *Workshop Items* section.
 
-![Workshop Items](https://github.com/tracerinteractive/TaskForce/assets/43829991/44ae5d03-544f-464e-88a6-0b4258b72bcf)
+![Steam Profile](https://github.com/tracerinteractive/TaskForce/assets/43829991/44ae5d03-544f-464e-88a6-0b4258b72bcf)
 
+The workshop maps you've uploaded should be listed.
+
+![Workshop Items](https://github.com/tracerinteractive/TaskForce/assets/43829991/5b6a6896-7fdb-488f-9ada-2dfa5212b468)
+
+Now right-click on the background of the page and *Copy Page URL*.
+
+![Page URL](https://github.com/tracerinteractive/TaskForce/assets/43829991/f3e82b0b-fc80-4713-8666-a183fff30ab0)
