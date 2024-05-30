@@ -1,9 +1,9 @@
 * [Download + Install](../#download--install)
 	* [Update Editor](../#update-editor)
 * [Create Project](../#create-project)
+	* [Update Project](../#update-project)
 	* [Add Game Content](../#add-game-content)
 	* [Buy Marketplace Content](https://www.unrealengine.com/marketplace/store)
-	* [Update Project](../#update-project)
 * [View Workshop](https://steamcommunity.com/app/611300/workshop/)
 
 ![Compile Shaders](https://github.com/tracerinteractive/TaskForce/assets/43829991/0e3d0425-a832-4ee0-8948-11198021bdca)
